@@ -96,6 +96,7 @@ endif
 
 # Updater
 ifneq ($(TARGET_BOOT_HAL),)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_vendor_ramdisk.mk)
 AB_OTA_PARTITIONS += \
     boot \
     init_boot \
