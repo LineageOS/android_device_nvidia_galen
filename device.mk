@@ -101,11 +101,13 @@ AB_OTA_PARTITIONS += \
     product \
     recovery \
     system \
+    system_dlkm \
     system_ext \
     vbmeta \
     vbmeta_system \
     vendor \
     vendor_boot \
+    vendor_dlkm \
     odm
 ifeq ($(TARGET_BOOT_HAL),smd)
 AB_OTA_POSTINSTALL_CONFIG += \
