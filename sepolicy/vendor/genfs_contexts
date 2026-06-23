@@ -1,3 +1,11 @@
 genfscon sysfs /devices/platform/bus@0/2490000.ethernet/net					u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/bus@0/14140000.pcie/pci0003:00/0003:00:00.0/0003:01:00.0/net	u:object_r:sysfs_net:s0
 genfscon sysfs /devices/platform/bus@0/14160000.pcie/pci0004:00/0004:00:00.0/0004:01:00.0/net	u:object_r:sysfs_net:s0
+
+# Usb
+genfscon sysfs /devices/platform/bus@0/3520000.padctl/usb2-0/3520000.padctl:ports:usb2-0:connector/power_supply/usb-charger-0	u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/bus@0/3550000.usb/udc										u:object_r:sysfs_udc:s0
+genfscon sysfs /devices/platform/bus@0/3610000.usb										u:object_r:sysfs_usb:s0
+genfscon sysfs /devices/platform/bus@0/c240000.i2c/i2c-2/2-0008/power_supply/ucsi-source-psy-2-00081				u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/bus@0/c240000.i2c/i2c-2/2-0008/power_supply/ucsi-source-psy-2-00082				u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/bus@0/c240000.i2c/i2c-2/2-0008/typec								u:object_r:sysfs_typec:s0
