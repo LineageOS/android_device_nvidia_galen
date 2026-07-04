@@ -31,3 +31,7 @@
 /dev/block/platform/bus@0/34[06]0000\.mmc/by-name/sce-fw(_b)?		u:object_r:bootloader_block_device:s0
 /dev/block/platform/bus@0/34[06]0000\.mmc/by-name/secure-os(_b)?	u:object_r:bootloader_block_device:s0
 /dev/block/platform/bus@0/34[06]0000\.mmc/by-name/xusb-fw(_b)?		u:object_r:bootloader_block_device:s0
+
+# Wakeup
+/sys/devices/platform/bus@0/c240000\.i2c/i2c-2/2-0008/power_supply/ucsi-source-psy-2-0008[0-9]/wakeup[1]?[0-9](/.*)?	u:object_r:sysfs_wakeup:s0
+/sys/devices/platform/bus@0/3610000.usb(/.*)?/wakeup(/.*)?								u:object_r:sysfs_wakeup:s0

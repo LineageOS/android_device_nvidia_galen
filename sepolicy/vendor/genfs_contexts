@@ -9,3 +9,13 @@ genfscon sysfs /devices/platform/bus@0/3610000.usb										u:object_r:sysfs_usb
 genfscon sysfs /devices/platform/bus@0/c240000.i2c/i2c-2/2-0008/power_supply/ucsi-source-psy-2-00081				u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/bus@0/c240000.i2c/i2c-2/2-0008/power_supply/ucsi-source-psy-2-00082				u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/bus@0/c240000.i2c/i2c-2/2-0008/typec								u:object_r:sysfs_typec:s0
+
+# Wakeup
+genfscon sysfs /devices/platform/bpmp/bpmp:i2c/i2c-0/0-003c/max77620-rtc/rtc/rtc0/alarmtimer.0.auto/wakeup	u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/bpmp/bpmp:i2c/i2c-0/0-003c/max77620-rtc/wakeup					u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/bus@0/14140000.pcie/pci0003:00/0003:00:00.0/0003:01:00.0/wakeup		u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/bus@0/14160000.pcie/pci0004:00/0004:00:00.0/0004:01:00.0/wakeup		u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/bus@0/3520000.padctl/usb2-0/3520000.padctl:ports:usb2-0:connector/wakeup	u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/bus@0/c240000.i2c/i2c-2/2-0008/wakeup						u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/bus@0/c2a0000.rtc/wakeup							u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/gpio-keys/wakeup								u:object_r:sysfs_wakeup:s0
