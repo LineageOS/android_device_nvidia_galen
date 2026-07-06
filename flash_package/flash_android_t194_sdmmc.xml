@@ -432,13 +432,14 @@
             <filename> tegra194-p2888-0001-p2822-0000.dtb </filename>
             <description> **Required.** Slot A; contains kernel device tree blob. </description>
         </partition>
-        <partition name="kernel-dtbo_a" type="data">
+        <partition name="dtbo_a" type="data">
             <allocation_policy> sequential </allocation_policy>
             <filesystem_type> basic </filesystem_type>
             <size> 524288 </size>
             <file_system_attribute> 0 </file_system_attribute>
             <allocation_attribute> 8 </allocation_attribute>
             <percent_reserved> 0 </percent_reserved>
+            <filename> dtbo.img </filename>
             <description> **Required.** Slot A; contains kernel device tree overlay. </description>
         </partition>
         <partition name="vendor_boot_a" type="data">
@@ -668,13 +669,14 @@
             <filename> tegra194-p2888-0001-p2822-0000.dtb </filename>
             <description> **Required.** Slot B; contains kernel device tree blob. </description>
         </partition>
-        <partition name="kernel-dtbo_b" type="data">
+        <partition name="dtbo_b" type="data">
             <allocation_policy> sequential </allocation_policy>
             <filesystem_type> basic </filesystem_type>
             <size> 524288 </size>
             <file_system_attribute> 0 </file_system_attribute>
             <allocation_attribute> 8 </allocation_attribute>
             <percent_reserved> 0 </percent_reserved>
+            <filename> dtbo.img </filename>
             <description> **Required.** Slot B; contains kernel device tree overlay. </description>
         </partition>
         <partition name="vendor_boot_b" type="data">

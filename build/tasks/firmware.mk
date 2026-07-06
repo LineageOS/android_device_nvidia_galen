@@ -241,6 +241,7 @@ $(_galen_blob): $(_p2972-0001_br_bct) $(_p2972-0004_br_bct) $(_p2972-0005_br_bct
 		 $(P2972-0001_SIGNED_PATH)/mce_c10_prod_cr_sigheader.bin.encrypt mts-mce 2 2 common; \
 		 $(P2972-0001_SIGNED_PATH)/mts_c10_prod_cr_sigheader.bin.encrypt mts-proper 2 2 common; \
 		 $(P2972-0001_SIGNED_PATH)/warmboot_t194_prod_sigheader.bin.encrypt sc7 2 2 common; \
+		 $(DTB_PATH)/dtbo_t19x.img dtbo 2 0 common; \
 		 $(TEGRA_FIRMWARE_ADDITIONS) \
 		 $(P2972-0001_SIGNED_PATH)/mb1_t194_prod_sigheader.bin.encrypt mb1 2 2 p2888-0001+p2822-0000.android; \
 		 $(P2972-0001_SIGNED_PATH)/tegra194-a02-bpmp_sigheader.dtb.encrypt bpmp-fw-dtb 2 0 p2888-0001+p2822-0000.android; \

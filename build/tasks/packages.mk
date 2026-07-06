@@ -76,6 +76,7 @@ $(_p2972_package_archive): $(INSTALLED_BMP_BLOB_TARGET) $(INSTALLED_CBOOT_TARGET
 	@$(LPFLASH_HOST) $(dir $@)/super_meta_only.img $(INSTALLED_SUPER_EMPTY_TARGET)
 	@cp $(GALEN_BL)/tegra194-p2888-0001-p2822-0000.dtb $(dir $@)/tegra194-p2888-0001-p2822-0000-bl.dtb
 	@cp $(DTB_PATH)/tegra194-p2888-0001-p2822-0000.dtb $(dir $@)/
+	@cp $(DTB_PATH)/dtbo_t19x.img $(dir $@)/dtbo.img
 	@cp $(GALEN_BCT)/*p2888* $(dir $@)/
 	@mv $(dir $@)/tegra194-a02-bpmp-p2888-a04.dtb $(dir $@)/tegra194-a02-bpmp-p2888-0001-a04.dtb
 	@cp $(GALEN_BCT)/tegra194-br-bct-sdmmc.cfg $(dir $@)/
@@ -126,6 +127,7 @@ $(_p3518_package_archive): $(INSTALLED_BMP_BLOB_TARGET) $(INSTALLED_CBOOT_TARGET
 	@cp $(GALEN_BL)/tegra194-p3668-all-p3509-0000.dtb $(dir $@)/tegra194-p3668-all-p3509-0000-bl.dtb
 	@cp $(DTB_PATH)/tegra194-p3668-0000-p3509-0000-android.dtb $(dir $@)/
 	@cp $(DTB_PATH)/tegra194-p3668-0001-p3509-0000-android.dtb $(dir $@)/
+	@cp $(DTB_PATH)/dtbo_t19x.img $(dir $@)/dtbo.img
 	@cp $(GALEN_BCT)/*p3668* $(dir $@)/
 	@mv $(dir $@)/tegra194-a02-bpmp-p3668-a00.dtb $(dir $@)/tegra194-a02-bpmp.dtb
 	@cp $(GALEN_BCT)/tegra194-br-bct-qspi-l4t.cfg $(dir $@)/
