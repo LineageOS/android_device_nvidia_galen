@@ -72,8 +72,6 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD += \
 # Copy to boot
 BOOT_KERNEL_MODULES := \
     system_heap.ko \
-    qcom-scm.ko \
-    qcom_tzmem.ko \
     arm_smmu.ko \
     tegra194-cpufreq.ko \
     tegra186-gpc-dma.ko \
