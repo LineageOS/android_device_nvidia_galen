@@ -14,6 +14,10 @@
 # limitations under the License.
 #
 
+# Gpu driver
+BOARD_VENDOR_KERNEL_MODULES_LOAD += \
+    nouveau
+
 # Usb Bluetooth
 BOARD_VENDOR_KERNEL_MODULES_LOAD += \
     btusb
