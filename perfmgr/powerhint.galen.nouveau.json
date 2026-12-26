@@ -1,0 +1,154 @@
+{
+    "Nodes": [
+        {
+            "Name": "CPUMinFreq",
+            "Paths": [
+                "/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq",
+                "/sys/devices/system/cpu/cpu2/cpufreq/scaling_min_freq",
+                "/sys/devices/system/cpu/cpu4/cpufreq/scaling_min_freq"
+            ],
+            "Values": [
+                "115200",
+                "192000",
+                "268800",
+                "345600",
+                "422400",
+                "499200",
+                "576000",
+                "652800",
+                "729600",
+                "806400",
+                "883200",
+                "960000",
+                "1036800",
+                "1113600",
+                "1190400",
+                "1267200",
+                "1344000",
+                "1420800",
+                "1497600",
+                "1574400",
+		"1651200",
+		"1728000",
+		"1804800",
+		"1881600",
+		"1907200"
+            ],
+            "DefaultIndex": 0,
+            "ResetOnInit": true
+        },
+        {
+            "Name": "GPUMinFreq",
+            "Paths": [
+                "/sys/class/devfreq/17000000.gpu/min_freq"
+            ],
+            "Values": [
+                "114750000",
+                "204000000",
+                "306000000",
+                "408000000",
+                "510000000",
+                "599250000",
+                "701250000",
+                "752250000",
+                "803250000",
+                "905250000",
+                "956250000",
+                "1007250000",
+                "1058250000",
+                "1109250000",
+                "1198500000",
+                "1287750000",
+                "1377000000"
+            ],
+            "DefaultIndex": 0,
+            "ResetOnInit": true
+        }
+    ],
+    "Actions": [
+        {
+            "PowerHint": "INTERACTION",
+            "Node": "CPUMinFreq",
+            "Duration": 1000,
+            "Value": "1344000"
+        },
+        {
+            "PowerHint": "INTERACTION",
+            "Node": "GPUMinFreq",
+            "Duration": 1000,
+            "Value": "510000000"
+        },
+        {
+            "PowerHint": "GAME_LOADING",
+            "Node": "CPUMinFreq",
+            "Duration": 0,
+            "Value": "1344000"
+        },
+        {
+            "PowerHint": "GAME",
+            "Node": "CPUMinFreq",
+            "Duration": 0,
+            "Value": "1344000"
+        },
+        {
+            "PowerHint": "GAME",
+            "Node": "GPUMinFreq",
+            "Duration": 0,
+            "Value": "510000000"
+        },
+        {
+            "PowerHint": "DISPLAY_INACTIVE",
+            "Node": "CPUMinFreq",
+            "Duration": 0,
+            "Value": "115200"
+        },
+        {
+            "PowerHint": "LAUNCH",
+            "Node": "CPUMinFreq",
+            "Duration": 5000,
+            "Value": "1420800"
+        },
+        {
+            "PowerHint": "LAUNCH",
+            "Node": "GPUMinFreq",
+            "Duration": 5000,
+            "Value": "306000000"
+        },
+        {
+            "PowerHint": "DISPLAY_CHANGE",
+            "Node": "CPUMinFreq",
+            "Duration": 5000,
+            "Value": "1574400"
+        },
+        {
+            "PowerHint": "DISPLAY_CHANGE",
+            "Node": "GPUMinFreq",
+            "Duration": 5000,
+            "Value": "306000000"
+        },
+        {
+            "PowerHint": "DISPLAY_UPDATE_IMMINENT",
+            "Node": "CPUMinFreq",
+            "Duration": 5000,
+            "Value": "1574400"
+        },
+        {
+            "PowerHint": "DISPLAY_UPDATE_IMMINENT",
+            "Node": "GPUMinFreq",
+            "Duration": 5000,
+            "Value": "306000000"
+        },
+        {
+            "PowerHint": "FIXED_PERFORMANCE",
+            "Node": "CPUMinFreq",
+            "Duration": 0,
+            "Value": "1907200"
+        },
+        {
+            "PowerHint": "FIXED_PERFORMANCE",
+            "Node": "GPUMinFreq",
+            "Duration": 0,
+            "Value": "1377000000"
+        }
+    ]
+}

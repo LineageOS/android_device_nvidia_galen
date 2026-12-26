@@ -19,3 +19,9 @@ prebuilt_etc {
     src: "powerhint.galen.json",
     soc_specific: true,
 }
+
+prebuilt_etc {
+    name: "powerhint.galen.nouveau.json",
+    src: "powerhint.galen.nouveau.json",
+    soc_specific: true,
+}
