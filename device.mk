@@ -85,7 +85,9 @@ PRODUCT_COPY_FILES += \
 # Power
 ifeq ($(TARGET_POWER_HAL),perfmgr-lineage)
 PRODUCT_PACKAGES += \
-    powerhint.galen.json
+    powerhint.galen.json \
+    powerhint.galen.nouveau.json \
+    powerhint.nouveau.json
 endif
 
 # Shipping API
