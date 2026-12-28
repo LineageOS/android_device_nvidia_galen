@@ -564,6 +564,15 @@
             <filename> tegra194-p3668-0000-p3509-0000-android.dtb </filename>
             <description> **Required.** Slot A; contains recovery device tree blob. </description>
         </partition>
+        <partition name="init_boot_a" type="data">
+            <allocation_policy> sequential </allocation_policy>
+            <filesystem_type> basic </filesystem_type>
+            <size> 83886080 </size>
+            <file_system_attribute> 0 </file_system_attribute>
+            <allocation_attribute> 8 </allocation_attribute>
+            <percent_reserved> 0 </percent_reserved>
+            <description> **Required.** Slot A; contains the android init boot ramdisk. </description>
+        </partition>
         <partition name="vendor_boot_a" type="data">
             <allocation_policy> sequential </allocation_policy>
             <filesystem_type> basic </filesystem_type>
@@ -666,6 +675,15 @@
             <filename> tegra194-p3668-0000-p3509-0000-android.dtb </filename>
             <description> **Required.** Slot B; contains recovery device tree blob. </description>
         </partition>
+        <partition name="init_boot_b" type="data">
+            <allocation_policy> sequential </allocation_policy>
+            <filesystem_type> basic </filesystem_type>
+            <size> 83886080 </size>
+            <file_system_attribute> 0 </file_system_attribute>
+            <allocation_attribute> 8 </allocation_attribute>
+            <percent_reserved> 0 </percent_reserved>
+            <description> **Required.** Slot B; contains the android init boot ramdisk. </description>
+        </partition>
         <partition name="vendor_boot_b" type="data">
             <allocation_policy> sequential </allocation_policy>
             <filesystem_type> basic </filesystem_type>
@@ -721,7 +739,7 @@
         <partition name="misc" type="data">
             <allocation_policy> sequential </allocation_policy>
             <filesystem_type> basic </filesystem_type>
-            <start_location> 0x30000000 </start_location>
+            <start_location> 0x40000000 </start_location>
             <size> 2097152 </size>
             <file_system_attribute> 0 </file_system_attribute>
             <allocation_attribute> 0x8 </allocation_attribute>

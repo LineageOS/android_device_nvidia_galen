@@ -1,6 +1,7 @@
 # General partitions
 /dev/block/platform/bus@0/3460000\.mmc/mmcblk0rpmb			u:object_r:rpmb_block_device:s0
 /dev/block/platform/bus@0/34[06]0000\.mmc/by-name/boot(_[ab])? 		u:object_r:boot_block_device:s0
+/dev/block/platform/bus@0/34[06]0000\.mmc/by-name/init_boot(_[ab])? 	u:object_r:boot_block_device:s0
 /dev/block/platform/bus@0/34[06]0000\.mmc/by-name/fac_rst_protection	u:object_r:frp_block_device:s0
 /dev/block/platform/bus@0/34[06]0000\.mmc/by-name/dtbo(_[ab])?	 	u:object_r:dtbo_block_device:s0
 /dev/block/platform/bus@0/34[06]0000\.mmc/by-name/metadata		u:object_r:metadata_block_device:s0

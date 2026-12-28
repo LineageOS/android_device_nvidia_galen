@@ -98,6 +98,7 @@ endif
 ifneq ($(TARGET_BOOT_HAL),)
 AB_OTA_PARTITIONS += \
     boot \
+    init_boot \
     product \
     recovery \
     system \
