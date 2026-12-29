@@ -17,8 +17,11 @@ import /vendor/etc/init/hw/init.t19x.rc
 import /vendor/etc/init/hw/init.galen_common.rc
 
 on fs
-    mount_all /vendor/etc/fstab.galen
+    mount_all /vendor/etc/fstab.galen --early
     swapon_all /vendor/etc/fstab.galen
+
+on late-fs
+    mount_all /vendor/etc/fstab.galen --late
 
 # Enable all cores
 on init

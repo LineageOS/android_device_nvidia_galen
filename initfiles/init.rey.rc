@@ -20,5 +20,8 @@ on init
     setprop ro.vendor.audio.primary.device 7
 
 on fs
-    mount_all /vendor/etc/fstab.rey
+    mount_all /vendor/etc/fstab.rey --early
     swapon_all /vendor/etc/fstab.rey
+
+on late-fs
+    mount_all /vendor/etc/fstab.rey --late

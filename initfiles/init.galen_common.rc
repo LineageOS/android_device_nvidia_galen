@@ -18,6 +18,9 @@ on boot
     # CPU governor scaling settings
     write /sys/devices/system/cpu/cpufreq/schedutil/up_rate_limit_us 0
 
+on early-fs
+    start vold
+
 on fs
     setprop ro.wifi.sdmmc 1
 
